@@ -1,14 +1,5 @@
 ### Olá sou Daniel Benevides 
-- 🎓Sou estudante de Engenharia de Software
-
-   
-
-
-<div style="display: inline_block"><br>
-  <img align="center" alt="Daniel-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="DAniel-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Daniel-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
+- 🎓Sou estudante de Análise e Desenvolvimento de Sistemas
 
 ##
 
