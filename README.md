@@ -1,5 +1,5 @@
-### Olá sou Daniel Benevides 
-- 🎓Sou estudante de Análise e Desenvolvimento de Sistemas
+### Olá, sou Daniel Benevides 
+- 🎓Estudante de Análise e Desenvolvimento de Sistemas
 
 ##
 
